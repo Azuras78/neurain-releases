@@ -16,13 +16,18 @@ macOS · Windows · Linux — français, anglais, allemand, espagnol.
 
 ## Télécharger
 
-| Système | Fichier | |
-|---|---|---|
-| **macOS** (Apple Silicon) | `Neurain_x.y.z_aarch64.dmg` | [Télécharger](https://github.com/Azuras78/neurain-releases/releases/latest) |
-| **Windows** | `Neurain_x.y.z_x64-setup.exe` | [Télécharger](https://github.com/Azuras78/neurain-releases/releases/latest) |
-| **Linux** (universel) | `Neurain_x.y.z_amd64.AppImage` | [Télécharger](https://github.com/Azuras78/neurain-releases/releases/latest) |
-| **Linux** (Debian, Ubuntu) | `Neurain_x.y.z_amd64.deb` | [Télécharger](https://github.com/Azuras78/neurain-releases/releases/latest) |
-| **Linux** (Fedora, RHEL) | `Neurain-x.y.z-1.x86_64.rpm` | [Télécharger](https://github.com/Azuras78/neurain-releases/releases/latest) |
+Ces liens pointent toujours vers la **dernière version** : ils ne changent pas
+d'une sortie à l'autre.
+
+| Système | |
+|---|---|
+| **macOS** — Apple Silicon (M1 et suivants) | [Neurain.dmg](https://github.com/Azuras78/neurain-releases/releases/latest/download/Neurain-macOS-AppleSilicon.dmg) |
+| **Windows** — 64 bits | [Neurain-setup.exe](https://github.com/Azuras78/neurain-releases/releases/latest/download/Neurain-Windows-x64-setup.exe) |
+| **Linux** — universel | [Neurain.AppImage](https://github.com/Azuras78/neurain-releases/releases/latest/download/Neurain-Linux-x86_64.AppImage) |
+| **Linux** — Debian, Ubuntu | [Neurain.deb](https://github.com/Azuras78/neurain-releases/releases/latest/download/Neurain-Linux-amd64.deb) |
+| **Linux** — Fedora, RHEL | [Neurain.rpm](https://github.com/Azuras78/neurain-releases/releases/latest/download/Neurain-Linux-x86_64.rpm) |
+
+Toutes les versions, avec leurs notes : [page des releases](https://github.com/Azuras78/neurain-releases/releases).
 
 ## Premier lancement
 
