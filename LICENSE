@@ -1,0 +1,58 @@
+Copyright © 2026 Azuras. Tous droits réservés.
+
+Neurain est un logiciel propriétaire.
+
+
+GRATUIT
+
+Neurain est aujourd'hui distribué GRATUITEMENT. Vous pouvez le télécharger,
+l'installer et l'utiliser, à titre personnel comme professionnel, sans frais.
+Aucune date de fin n'est annoncée.
+
+Cette gratuité est acquise, pas prêtée : une version obtenue gratuitement reste
+utilisable sans limite de durée, quoi qu'il advienne ensuite. Elle ne cessera
+pas de fonctionner, ne demandera jamais de clé, et n'a besoin d'aucune connexion
+pour continuer à s'ouvrir. Rien dans le logiciel ne surveille de date.
+
+Si les versions futures devenaient payantes, ce serait en PAIEMENT UNIQUE — pas
+d'abonnement — et cela ne retirerait rien à ce que vous avez déjà obtenu.
+
+
+CE QUI N'EST PAS ACCORDÉ
+
+Sauf autorisation écrite préalable :
+  — la redistribution, la revente ou la mise à disposition de l'application ;
+  — la modification, la décompilation ou la rétro-ingénierie ;
+  — la réutilisation du code source dans un autre projet.
+
+
+GARANTIE
+
+Le logiciel est fourni « en l'état », sans garantie d'aucune sorte, expresse ou
+implicite. L'auteur ne pourra être tenu responsable d'un dommage, d'une perte de
+données ou d'un préjudice résultant de son utilisation.
+
+Vos données vous appartiennent et restent sur votre machine. Neurain en fait une
+sauvegarde automatique à chaque démarrage, dans le dossier NeurainBackups, et en
+conserve les quinze dernières — mais la sauvegarde de vos données vous incombe.
+
+
+SIGNATURE
+
+Cette version n'est ni notariée par Apple, ni signée par un certificat Windows.
+Les deux systèmes affichent donc un avertissement au premier lancement. La
+marche à suivre est décrite sur la page de téléchargement. Ce n'est pas un
+défaut du logiciel : c'est le prix d'une distribution indépendante.
+
+
+---
+
+POLICES EMBARQUÉES
+
+L'application inclut cinq familles de caractères sous SIL Open Font License 1.1,
+dont les termes propres s'appliquent et priment pour ces fichiers :
+Plus Jakarta Sans, Inter, Lora, JetBrains Mono, Fraunces.
+Voir src/assets/fonts/OFL.txt et src/assets/fonts/FONTS.md.
+
+Le présent avis ne restreint en rien les droits conférés par la SIL OFL sur ces
+polices.
