@@ -2,118 +2,134 @@
 
 # Neurain
 
-**Penser, planifier, lier — trois espaces dans une seule app de bureau.**
+**Think, plan, connect — three spaces in one desktop app.**
 
-Tout reste sur votre machine, dans une base chiffrée.
+Everything stays on your machine, in an encrypted database.
+No account. No server. No network requests.
 
-macOS · Windows · Linux — français, anglais, allemand, espagnol.
+macOS · Windows · Linux — available in English, French, German and Spanish.
 
-### [⬇︎ Télécharger la dernière version](https://github.com/Azuras78/neurain-releases/releases/latest)
+### [⬇︎ Download the latest version](https://github.com/Azuras78/neurain-releases/releases/latest)
 
 </div>
 
 ---
 
-## Télécharger
+## Download
 
-Ces liens pointent toujours vers la **dernière version** : ils ne changent pas
-d'une sortie à l'autre.
+These links always point to the newest release — they never change.
 
-| Système | |
+| System | |
 |---|---|
-| **macOS** — Intel et Apple Silicon | [Neurain.dmg](https://github.com/Azuras78/neurain-releases/releases/latest/download/Neurain-macOS.dmg) |
-| **Windows** — 64 bits | [Neurain-setup.exe](https://github.com/Azuras78/neurain-releases/releases/latest/download/Neurain-Windows-x64-setup.exe) |
-| **Linux** — universel | [Neurain.AppImage](https://github.com/Azuras78/neurain-releases/releases/latest/download/Neurain-Linux-x86_64.AppImage) |
+| **macOS** — Intel and Apple Silicon | [Neurain.dmg](https://github.com/Azuras78/neurain-releases/releases/latest/download/Neurain-macOS.dmg) |
+| **Windows** — 64-bit | [Neurain-setup.exe](https://github.com/Azuras78/neurain-releases/releases/latest/download/Neurain-Windows-x64-setup.exe) |
+| **Linux** — universal | [Neurain.AppImage](https://github.com/Azuras78/neurain-releases/releases/latest/download/Neurain-Linux-x86_64.AppImage) |
 | **Linux** — Debian, Ubuntu | [Neurain.deb](https://github.com/Azuras78/neurain-releases/releases/latest/download/Neurain-Linux-amd64.deb) |
 | **Linux** — Fedora, RHEL | [Neurain.rpm](https://github.com/Azuras78/neurain-releases/releases/latest/download/Neurain-Linux-x86_64.rpm) |
 
-Toutes les versions, avec leurs notes : [page des releases](https://github.com/Azuras78/neurain-releases/releases).
+Every version, with release notes: [all releases](https://github.com/Azuras78/neurain-releases/releases).
 
-## Premier lancement
+## First launch — read this first
 
-Neurain est une application indépendante : elle n'est ni notariée par Apple, ni
-signée par un certificat Windows. Ces deux signatures sont payantes et annuelles.
-Votre système affiche donc un avertissement la première fois — une fois pour
-toutes, jamais ensuite.
+**Your system will show a warning the first time. This is expected.**
 
-**macOS** — Ouvrez le `.dmg`, glissez Neurain dans Applications. Au premier
-lancement, **clic droit sur l'app → « Ouvrir »**, puis « Ouvrir » dans la
-fenêtre qui s'affiche. Un double-clic direct serait refusé ; le clic droit est
-la façon dont macOS vous laisse décider.
+Neurain is an independent app. It hasn't paid for Apple's notarisation or a
+Windows code-signing certificate — both are annual fees. That's the only reason
+for the warning. It appears once, never again.
 
-**Windows** — Lancez le `.exe`. Si SmartScreen s'interpose :
-**« Informations complémentaires » → « Exécuter quand même »**.
+**macOS** — Open the `.dmg`, drag Neurain into Applications. Then
+**right-click the app → "Open"**, and confirm. A plain double-click will be
+refused; right-click is how macOS lets you decide for yourself.
 
-**Linux** — Rendez l'AppImage exécutable puis lancez-la :
+**Windows** — Run the `.exe`. If SmartScreen appears:
+**"More info" → "Run anyway"**.
 
-```bash
-chmod +x Neurain_*.AppImage
-./Neurain_*.AppImage
-```
-
-Ou installez le paquet de votre distribution :
+**Linux** — Make the AppImage executable, then run it:
 
 ```bash
-sudo dpkg -i Neurain_*.deb      # Debian, Ubuntu
-sudo rpm -i Neurain-*.rpm       # Fedora, RHEL
+chmod +x Neurain-Linux-x86_64.AppImage
+./Neurain-Linux-x86_64.AppImage
 ```
 
-## Les trois espaces
+Or install your distribution's package:
 
-**Penser** — écrire. Notes en markdown, étiquettes, épingles, corbeille,
-recherche dans le texte. Tapez `# ` pour un titre, `- ` pour une liste,
-`[] ` pour une case à cocher : la mise en forme se fait sous vos doigts.
-Vous avez déjà des notes ailleurs ? Déposez vos fichiers `.md` sur la fenêtre.
+```bash
+sudo dpkg -i Neurain-Linux-amd64.deb      # Debian, Ubuntu
+sudo rpm -i Neurain-Linux-x86_64.rpm      # Fedora, RHEL
+```
 
-**Planifier** — organiser. Semaine, jour, liste, terminées ; priorités,
-échéances, récurrence, sous-tâches, minuteur Pomodoro. Et un ajout rapide qui
-comprend ce que vous écrivez : `appeler Léa demain !p1`.
+## Three spaces
 
-**Lier** — relier. Canvas de nœuds et cartes mentales : `Tab` crée un enfant,
-`Entrée` un frère. Neuf mises en page automatiques, treize modèles, et des liens
-vivants vers vos notes et vos tâches.
+**Think** — write. Markdown notes that format themselves as you type: `# ` for a
+heading, `- ` for a list, `[] ` for a checkbox. Tags, pins, archive, trash,
+full-text search.
 
-## Vos données
+Already have notes elsewhere? **Drop your `.md` files onto the window** — one
+note per file, tags recognised on arrival.
 
-Elles ne quittent pas votre ordinateur. Pas de compte, pas de serveur, pas de
-télémétrie, **aucune requête réseau** — l'application ne contient aucun client
-HTTP, et sa politique de sécurité interdit toute sortie même par accident.
+**Plan** — organise. Week, today, list and done views; priorities, due dates,
+recurrence, subtasks, reminders, a Pomodoro timer. Quick add understands what
+you write: `call Lea tomorrow !p1` lands on the right day with the right
+priority.
 
-Le stockage est une base **SQLCipher** dans `~/.neurain/`. La clé de chiffrement
-est tirée au hasard sur votre machine au premier lancement, puis rangée dans le
-trousseau du système : elle n'existe ni dans le code, ni dans le binaire, ni
-dans le fichier que vous venez de télécharger. Lire le code source ne donnerait
-donc accès à rien.
+**Connect** — relate. A free canvas and mind maps: `Tab` creates a child,
+`Enter` a sibling, each branch takes its own ink. Nine automatic layouts,
+thirteen templates, and nodes that point at your real notes and real tasks.
+Export to PDF or SVG.
 
-Si le trousseau n'est pas disponible (Linux sans agent, session de service), la
-clé retombe dans `~/.neurain/neurain.key`, lisible par votre seul compte.
-L'application **dit laquelle des deux** dans Paramètres → Base de données : elle
-ne prétend pas être mieux protégée qu'elle ne l'est.
+## Your data
 
-Ce que cela protège : une base copiée sur une clé USB, lue depuis une autre
-session de l'ordinateur, ou récupérée dans une sauvegarde.
-Ce que cela ne protège pas — et qu'aucune application locale ne peut protéger :
-la session déverrouillée de la personne qui utilise l'app.
+It never leaves your computer. No account, no server, no telemetry, and
+**no network requests** — the app contains no HTTP client at all, and its
+security policy forbids adding one, even by accident.
 
-Une sauvegarde automatique est faite à chaque démarrage dans
-`~/.neurain/NeurainBackups/`, seulement si quelque chose a changé depuis la
-précédente. Les quinze dernières sont conservées.
+Storage is a **SQLCipher** database in `~/.neurain/`. The encryption key is
+generated at random on your machine at first launch and kept in your system
+keychain. It exists neither in the source code, nor in the binary, nor in the
+file you just downloaded — so reading the source would give access to nothing.
 
-## Combien ça coûte
+If no keychain is available (Linux without an agent, a service session), the key
+falls back to `~/.neurain/neurain.key`, readable only by your account. The app
+**tells you which of the two** under Settings → Database. It doesn't claim to be
+better protected than it is.
 
-Rien, aujourd'hui. Aucune date de fin n'est annoncée.
+What this protects: a database copied to a USB stick, read from another session
+on the computer, or recovered from a backup.
+What it does not protect — and no local app can: the unlocked session of the
+person using it.
 
-Si les versions futures deviennent un jour payantes, ce sera en **achat unique**,
-jamais en abonnement — et cela ne retirera rien à ce que vous avez déjà :
-une version obtenue gratuitement continue de fonctionner indéfiniment, sans clé
-et sans connexion. Rien dans le logiciel ne surveille de date.
+A backup runs automatically at every start, into `~/.neurain/NeurainBackups/`,
+and only when something has changed. The last fifteen are kept.
 
-## Signaler un problème
+## What Neurain does not do
 
-[Ouvrir un ticket](https://github.com/Azuras78/neurain-releases/issues) — en
-précisant votre système et ce que vous faisiez.
+Saying this up front saves you a download.
+
+- **No mobile app**, and none planned.
+- **No sync between machines.** That's the direct consequence of "nothing leaves
+  your computer".
+- **No collaboration** — Neurain is a personal tool, with no sharing or comments.
+- **No AI features.** There aren't any, and adding them would mean a server.
+
+## What it costs
+
+Nothing, today. No end date is announced.
+
+If future versions ever become paid, it will be a **one-time purchase**, never a
+subscription — and it will take nothing away from what you already have. A copy
+obtained for free keeps working indefinitely, with no key and no connection.
+Nothing in the software watches a date.
+
+## Something wrong?
+
+[Open an issue](https://github.com/Azuras78/neurain-releases/issues) — tell us
+your system and what you were doing.
+
+Windows and Linux reports are especially welcome: development happens on macOS,
+so those two builds have had far fewer eyes on them. If something looks off,
+it probably is — please say so.
 
 ---
 
-Ce dépôt ne contient que les paquets téléchargeables et leur mode d'emploi.
-Le code source de Neurain n'est pas public. Voir [LICENSE](LICENSE).
+This repository holds the downloadable packages and their instructions, nothing
+else. Neurain's source code is not public. See [LICENSE](LICENSE).
