@@ -21,7 +21,7 @@ d'une sortie à l'autre.
 
 | Système | |
 |---|---|
-| **macOS** — Apple Silicon (M1 et suivants) | [Neurain.dmg](https://github.com/Azuras78/neurain-releases/releases/latest/download/Neurain-macOS-AppleSilicon.dmg) |
+| **macOS** — Intel et Apple Silicon | [Neurain.dmg](https://github.com/Azuras78/neurain-releases/releases/latest/download/Neurain-macOS.dmg) |
 | **Windows** — 64 bits | [Neurain-setup.exe](https://github.com/Azuras78/neurain-releases/releases/latest/download/Neurain-Windows-x64-setup.exe) |
 | **Linux** — universel | [Neurain.AppImage](https://github.com/Azuras78/neurain-releases/releases/latest/download/Neurain-Linux-x86_64.AppImage) |
 | **Linux** — Debian, Ubuntu | [Neurain.deb](https://github.com/Azuras78/neurain-releases/releases/latest/download/Neurain-Linux-amd64.deb) |
@@ -63,6 +63,7 @@ sudo rpm -i Neurain-*.rpm       # Fedora, RHEL
 **Penser** — écrire. Notes en markdown, étiquettes, épingles, corbeille,
 recherche dans le texte. Tapez `# ` pour un titre, `- ` pour une liste,
 `[] ` pour une case à cocher : la mise en forme se fait sous vos doigts.
+Vous avez déjà des notes ailleurs ? Déposez vos fichiers `.md` sur la fenêtre.
 
 **Planifier** — organiser. Semaine, jour, liste, terminées ; priorités,
 échéances, récurrence, sous-tâches, minuteur Pomodoro. Et un ajout rapide qui
